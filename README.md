@@ -76,10 +76,10 @@ The wizard keeps its place in `~/WhatsApp-Live/INSTALL-PROGRESS.md`, so an insta
 
 ## A first step for heavy accounts (optional)
 
-Not sure how much traffic you have, or whether a machine judging it would help? Run the export-based [boss-pa-whatsapp-triage](https://github.com/Say-Sheji-Group-Sdn-Bhd/boss-pa-whatsapp-triage) for three days first:
+Not sure how much traffic you have, or whether a machine judging it would help? Run the export-based [saysheji-os-whatsapp-triage](https://github.com/Say-Sheji-Group-Sdn-Bhd/saysheji-os-whatsapp-triage) for three days first:
 
 ```bash
-npx skills add Say-Sheji-Group-Sdn-Bhd/boss-pa-whatsapp-triage
+npx skills add Say-Sheji-Group-Sdn-Bhd/saysheji-os-whatsapp-triage
 ```
 
 It builds a one-page board on demand from a snapshot of your history, with nothing resident, and shows you on your own chats what "what needs me today" looks like, and how much there is of it, before you hand the job to a daemon.
@@ -88,7 +88,7 @@ It builds a one-page board on demand from a snapshot of your history, with nothi
 
 - Not an auto-reply bot, not bulk messaging, not a way to read another person's number or to watch a team.
 - Not the WhatsApp Business API or Cloud API, and not built on an unofficial WhatsApp library.
-- Not `boss-pa-whatsapp-triage`, which builds a board on demand from an exported history, on any computer.
+- Not `saysheji-os-whatsapp-triage`, which builds a board on demand from an exported history, on any computer.
 - Not a hosted service: nothing runs anywhere but your Mac and the Claude Code runs it starts.
 - Not a set of fixed opinions: every default comes with its reason, and the wizard asks you to rule on it for your own business.
 

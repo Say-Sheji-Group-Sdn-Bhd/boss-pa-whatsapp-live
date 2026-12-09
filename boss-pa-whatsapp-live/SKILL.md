@@ -1,6 +1,6 @@
 ---
 name: boss-pa-whatsapp-live
-description: "Live WhatsApp triage for the owner's personal number on an always-on Mac: a local daemon reads WhatsApp Desktop's own database read only, a rule gate picks which message bursts earn a headless Claude run, each run judges the conversation and drafts a reply, and a private board on the owner's tailnet shows it all. It never sends: the owner presses send. Use when the owner wants it set up or an install continued (\"set up whatsapp live\", \"install whatsapp live\"), updated (\"update whatsapp live\"), operated (\"is my whatsapp live running\", pause, restart, logs), diagnosed (\"why didn't this message show on my board\", a failed run, a board that will not open) or removed (\"uninstall whatsapp live\"). NOT the WhatsApp Business or Cloud API, NOT an unofficial WhatsApp library or browser automation, NOT the export-based boss-pa-whatsapp-triage kit, NOT reading WhatsApp to answer a question (boss-pa-whatsapp-read)."
+description: "Live WhatsApp triage for the owner's personal number on an always-on Mac: a local daemon reads WhatsApp Desktop's own database read only, a rule gate picks which message bursts earn a headless Claude run, each run judges the conversation and drafts a reply, and a private board on the owner's tailnet shows it all. It never sends: the owner presses send. Use when the owner wants it set up or an install continued (\"set up whatsapp live\", \"install whatsapp live\"), updated (\"update whatsapp live\"), operated (\"is my whatsapp live running\", pause, restart, logs), diagnosed (\"why didn't this message show on my board\", a failed run, a board that will not open) or removed (\"uninstall whatsapp live\"). NOT the WhatsApp Business or Cloud API, NOT an unofficial WhatsApp library or browser automation, NOT the export-based saysheji-os-whatsapp-triage kit, NOT reading WhatsApp to answer a question (boss-pa-whatsapp-read)."
 ---
 
 # boss-pa-whatsapp-live
@@ -80,5 +80,5 @@ The daemon imports the reader and dossier scripts from this payload (`paths.read
 
 - Not an auto-reply bot, not bulk messaging, not a way to read another person's number or watch a team.
 - Not the WhatsApp Business API or Cloud API, and not an unofficial library: the only door is WhatsApp Desktop's database on the owner's own Mac.
-- Not `boss-pa-whatsapp-triage`, which builds a one-page board on demand from an exported history, on any computer. This one runs all day on one always-on Mac.
+- Not `saysheji-os-whatsapp-triage`, which builds a one-page board on demand from an exported history, on any computer. This one runs all day on one always-on Mac.
 - Not a hosted service. Nothing is deployed anywhere, and the board has no login, so the owner's tailnet is its only lock.
